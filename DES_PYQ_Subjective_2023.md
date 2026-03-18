@@ -231,7 +231,7 @@ A AND B   = (A NOR A) NOR (B NOR B)
 
 ---
 
-## Q7: Short Answers (Any Two)
+## Q7: Short Answers (All Four Answered)
 
 ### (a) CMOS NAND Gate
 

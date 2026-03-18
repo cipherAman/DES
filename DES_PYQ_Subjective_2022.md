@@ -206,7 +206,7 @@ T₂ = M·Q₀Q₁ + M̅·Q̅₀Q̅₁
 
 ---
 
-## Q7: Short Answers (Any Two)
+## Q7: Short Answers (All Five Answered)
 
 ### (a) RAM (Random Access Memory)
 

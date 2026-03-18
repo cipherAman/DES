@@ -211,7 +211,7 @@ For 4-bit input (0–15), output = input²:
 
 ---
 
-## Q7: Short Answers (Any Four)
+## Q7: Short Answers (All Five Answered)
 
 ### (a) NOR Realization of f = AB + CD
 
@@ -279,6 +279,38 @@ An **n-bit register** using D flip-flops:
 With LOAD control:
   D_input of FFᵢ = LOAD · Dataᵢ + LOAD̅ · Qᵢ
 ```
+
+### (e) NAND Realization of f = AB + CD
+
+**Step 1:** Start with SOP expression:
+```
+f = AB + CD
+```
+
+**Step 2:** Apply double complement:
+```
+f = (AB + CD)̿
+```
+
+**Step 3:** Apply De Morgan's on the inner complement:
+```
+f = ((AB)̄ · (CD)̄)̄
+```
+
+**Step 4:** This is NAND of NANDs — a **two-level NAND-NAND** circuit!
+
+```
+Gate 1: P = A NAND B = (AB)̄
+Gate 2: Q = C NAND D = (CD)̄
+Gate 3: f = P NAND Q = ((AB)̄ · (CD)̄)̄ = AB + CD  ✓
+```
+
+**Total: 3 NAND gates**
+
+**General Rule:** Any SOP expression → NAND-NAND implementation:
+- **First level:** One NAND gate per product term (replace AND gates)
+- **Second level:** One NAND gate combining all first-level outputs (replace OR gate)
+- Single-variable terms need a NAND inverter (e.g., A alone → NAND(A,A) = A̅, then feed to second level)
 
 ---
 
